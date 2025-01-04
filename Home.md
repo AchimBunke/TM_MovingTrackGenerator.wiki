@@ -59,14 +59,50 @@ This table shows which materials are supported and how they are displayed for mo
 |  | TrackWall | $$\color{violet} Invisible$$ |  | Stadium\Media\Modifier\PlatformIce\TrackWall |
 | Stadium\Media\Modifier\PlatformPlastic |  | $$\color{violet} Invisible$$ |  |  |
 | Stadium\Media\Modifier\Reset |  | $$\color{red} Crash$$ |  |  |
-
-
-
-
-
-$$\color{red} Crash$$
-$$\color{violet} Invisible$$
-$$\color{lime} Visible$$
-$$\color{orange} Mixed$$
-$$\color{gray} Not Tested$$
+| Stadium\Media\Modifier\SlowMotion |  | $$\color{gray} Not Tested$$ |  |  |
+| Stadium\Media\Modifier\Turbo |  | $$\color{gray} Not Tested$$ |  |  |
+| Stadium\Media\Modifier\Turbo2 |  | $$\color{gray} Not Tested$$ |  |  |
+| Stadium\Media\Modifier\TurboRoulette |  | $$\color{gray} Not Tested$$ |  |  |
+| Stadium\Media\Material |  | $$\color{red} Crash$$ |  |  |
+| Stadium\Media\Material_BlockCustom |  | $$\color{orange} Mixed$$ |  |  |
+|  | CustomBricks | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomBricks |
+|  | CustomConcrete | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomConcrete |
+|  | CustomDirt | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomDirt |
+|  | CustomGlass | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomGlass |
+|  | CustomGrass | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomGrass |
+|  | CustomIce | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomIce |
+|  | CustomMetal | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomMetal |
+|  | CustomMetalPainted | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomMetalPainted |
+|  | CustomModAddSelfIllum | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomModAddSelfIllum |
+|  | CustomModAddSelfIllum2 | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomModAddSelfIllum2 |
+|  | CustomModColorize | $$\color{lime} Visible$$ |  | Stadium\Media\Material_BlockCustom\CustomModColorize |
+|  | CustomModColorize2 | $$\color{lime} Visible$$ |  | Stadium\Media\Material_BlockCustom\CustomModColorize2 |
+|  | CustomModDecal | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomModDecal |
+|  | CustomModDecal2 | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomModDecal2 |
+|  | CustomModOpaque | $$\color{lime} Visible$$ |  | Stadium\Media\Material_BlockCustom\CustomModOpaque |
+|  | CustomModOpaque2 | $$\color{lime} Visible$$ |  | Stadium\Media\Material_BlockCustom\CustomModOpaque2 |
+|  | CustomModSelfIllum | $$\color{lime} Visible$$ |  | Stadium\Media\Material_BlockCustom\CustomModSelfIllum |
+|  | CustomModSelfIllum2 | $$\color{lime} Visible$$ |  | Stadium\Media\Material_BlockCustom\CustomModSelfIllum2 |
+|  | CustomModSelfIllumSimple | $$\color{lime} Visible$$ |  | Stadium\Media\Material_BlockCustom\CustomModSelfIllumSimple |
+|  | CustomModSelfIllumSimple2 | $$\color{lime} Visible$$ |  | Stadium\Media\Material_BlockCustom\CustomModSelfIllumSimple2 |
+|  | CustomModTrans | $$\color{lime} Visible$$ |  | Stadium\Media\Material_BlockCustom\CustomModTrans |
+|  | CustomModTrans2 | $$\color{lime} Visible$$ |  | Stadium\Media\Material_BlockCustom\CustomModTrans2 |
+|  | CustomPlastic | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomPlastic |
+|  | CustomPlasticShiny | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomPlasticShiny |
+|  | CustomRock | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomRock |
+|  | CustomRoughWood | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomRoughWood |
+|  | CustomSand | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomSand |
+|  | CustomSnow | $$\color{violet} Invisible$$ |  | Stadium\Media\Material_BlockCustom\CustomSnow |
+| Stadium256\Media\Material |  | $$\color{red} Crash$$ |  |  |
+| Stadium256\Media\Material_BlockCustom |  | $$\color{lime} Visible$$ |  |  |
+| Effects\Media\Material |  | $$\color{red} Crash$$ |  |  |
+| Editors\MeshEditorMedia\Materials |  | $$\color{violet} Invisible$$ |  |  |
+| Techno3\Media\MaterialInstance |  | $$\color{red} Crash$$ |  |  |
+| Menu\Media\Material |  | $$\color{violet} Invisible$$ |  |  |
+| Menu\Media\MaterialModel |  | $$\color{violet} Invisible$$ |  |  |
+| Sky\Media\Material |  | $$\color{violet} Invisible$$ |  |  |
+| Clouds\Media\Material |  | $$\color{violet} Invisible$$ |  |  |
+| ShootMania\Media\Material |  | $$\color{violet} Invisible$$ |  |  |
+| PainterTech\Media\Material |  | $$\color{gray} Not Tested$$ |  |  |
+| Vehicles\Media\Material |  | $$\color{red} Crash$$ |  |  |
 
