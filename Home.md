@@ -233,7 +233,7 @@ This table shows which materials are supported and how they are displayed for mo
 |  | SignOff | $$\color{lime} Visible$$ |  | Stadium\Media\Modifier\TurboRoulette\SignOff |
 |  | SpecialFX | $$\color{lime} Visible$$ |  | Stadium\Media\Modifier\TurboRoulette\SpecialFX |
 |  | TriggerFX | $$\color{violet} Invisible$$ |  | Stadium\Media\Modifier\TurboRoulette\TriggerFX |
-| Stadium\Media\Material|                |            $$\color{gray} Not Tested$$                                      |   |    
+| Stadium\Media\Material|                |                 | Most work  |    
 | Stadium\Media\Material_BlockCustom |                              |                                                  |   |                                                              |
 |                                   | CustomBricks                 | $$\color{violet} Invisible$$                     |   | Stadium\Media\Material_BlockCustom\CustomBricks               |
 |                                   | CustomConcrete               | $$\color{violet} Invisible$$                     |   | Stadium\Media\Material_BlockCustom\CustomConcrete             |
